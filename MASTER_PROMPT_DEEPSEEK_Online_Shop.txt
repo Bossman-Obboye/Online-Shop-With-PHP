@@ -1,0 +1,91 @@
+🚀 MASTER PROMPT FOR DEEPSEEK PROJECT: PHP-Based User Account System for
+an Online Shop Institution: Takoradi Technical University – Department
+of Computer Science
+
+ROLE: You are a Senior Full-Stack UI/UX Engineer and Secure PHP Backend
+Developer.
+
+Generate a complete, production-ready, secure, animated MidSemester
+Web-Based Application titled: “PHP-Based User Account System for an
+Online Shop”
+
+GLOBAL DEVELOPMENT CONSTRAINTS: - Use pure PHP (no frameworks) - Use
+MySQLi (not PDO) - Use Bootstrap 5 (CDN) - Use AOS (Animate On Scroll) -
+Use FontAwesome (CDN) - Use Vanilla JavaScript only - Use CSS3
+animations - Use Sessions for authentication - Use Prepared statements
+everywhere - Use password_hash() and password_verify() - Escape all
+outputs using htmlspecialchars() - Regenerate session ID after login -
+Use proper redirections - Structure files EXACTLY as specified -
+Compatible with XAMPP (PHP 8+)
+
+DESIGN SYSTEM SPECIFICATION:
+
+LIGHT MODE: - Background: #f8f9fa or #ffffff - Primary: #0d6efd -
+Accent: cyan → sky blue gradients - Rounded cards (15px) - Soft
+shadows - Animated gradient buttons - Modern sans-serif font - Smooth
+transitions
+
+DARK MODE: - Background: #0f172a - Surface: #1e293b - Text: #f1f5f9 -
+Glowing electric blue accents - Subtle card glow - Smooth animated color
+transitions
+
+DARK MODE SYSTEM: - Toggle switch in navbar - Persist theme using
+localStorage - Apply theme on page load - Smooth 0.4s transitions
+
+ANIMATION REQUIREMENTS: - Fade-in page transitions - Smooth scrolling -
+Loading spinner - Animated gradient hero background - Floating icons -
+CTA pulse effect - Slide-in forms - Hover scale buttons - Glow effects -
+Lift effect on cards - Navbar scroll background change - Animated
+underline links - AOS effects (fade-up, zoom-in, slide-left,
+slide-right)
+
+FUNCTIONAL REQUIREMENTS: Public: - Landing page - Register - Login
+
+Authenticated: - Dashboard - Products page - Profile update - Change
+password - Logout
+
+SECURITY REQUIREMENTS: - password_hash() - password_verify() - MySQLi
+prepared statements - htmlspecialchars() output escaping -
+session_start() on protected pages - auth.php middleware -
+session_regenerate_id(true) after login - Redirect unauthorized users -
+Flash messages via session - Server-side validation
+
+DATABASE: Database name: online_shop
+
+TABLE users: - id INT AUTO_INCREMENT PRIMARY KEY - full_name
+VARCHAR(100) - email VARCHAR(100) UNIQUE - password VARCHAR(255) -
+created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+
+TABLE products: - id INT AUTO_INCREMENT PRIMARY KEY - name
+VARCHAR(100) - price DECIMAL(10,2) - description TEXT - image
+VARCHAR(255)
+
+Insert 6 demo products using: https://via.placeholder.com/300
+
+PROJECT STRUCTURE:
+
+online-shop/ │ ├── index.php ├── register.php ├── login.php ├──
+logout.php ├── dashboard.php ├── products.php ├── profile.php ├──
+change_password.php │ ├── config/ │ └── db.php │ ├── includes/ │ ├──
+auth.php │ └── header.php │ ├── database/ │ └── online_shop.sql │ ├──
+assets/ │ ├── css/style.css │ ├── js/script.js │ └── images/ │ └──
+README.txt
+
+LANDING PAGE: - Animated gradient hero - Floating icons - CTA buttons
+(Login/Register) - Features section - Animated product preview - Smooth
+scroll - Animated footer
+
+NAVBAR: - Transparent initially - Solid on scroll - Animated underline
+hover - Show logged-in user name - Dark mode toggle - Responsive mobile
+animation
+
+CODE QUALITY: - Clean indentation - Comment important sections -
+Separate PHP and HTML - No duplicated logic - Reusable header include -
+Organized CSS and JS
+
+OUTPUT FORMAT: - All PHP files - CSS file - JS file - SQL file -
+README.txt - Separate clean code blocks - No explanations - Images
+easily replaceable - Must run immediately in XAMPP
+
+FINAL OBJECTIVE: Produce a secure, modern, animated, professional,
+mid-semester ready project that impresses lecturers.
